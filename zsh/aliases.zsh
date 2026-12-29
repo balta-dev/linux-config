@@ -18,10 +18,8 @@ alias ps='ps auxf'
 alias ping='ping -c 10'
 alias less='less -R'
 alias cls='clear'
-alias apt-get='sudo apt-get'
 alias multitail='multitail --no-repeat -c'
 alias freshclam='sudo freshclam'
-alias obs='strace -e trace=execve obs'
 
 # Editor shortcuts
 alias vi='nvim'
@@ -34,11 +32,8 @@ alias dml='pactl unload-module module-loopback'
 alias eml0ms='pactl load-module module-loopback latency_ms=0'
 
 # Directory shortcuts
-alias zD='cd /run/media/balta/829707d9-cc45-42fe-8f9c-2bc0dda71a26/Descargas'
 alias mkcd='function _mkcd(){ mkdir -p "$1" && cd "$1"; }; _mkcd'
-alias mntdsk='udisksctl mount -b /dev/sda1'
 alias th='thunar . & disown && exit'
-alias ehypr='nano ~/.config/hypr/hyprland.conf'
 
 # Remap input
 alias startR='input-remapper-gtk'
@@ -58,7 +53,6 @@ alias rmd='/bin/rm  --recursive --force --verbose'
 
 # LS variants
 alias la='ls -Alh'
-alias ls='ls -aFh --color=always'
 alias lx='ls -lXBh'
 alias lk='ls -lSrh'
 alias lc='ls -lcrh'
@@ -122,4 +116,3 @@ alias sha1='openssl sha1'
 alias clickpaste='sleep 3; xdotool type "$(xclip -o -selection clipboard)"'
 alias kssh="kitty +kitten ssh"
 alias gitp="git add -A && git commit -m 'hotfix' && git push"
-alias runp="cd VManager && dotnet run -c Release -r linux-x64 && .." 

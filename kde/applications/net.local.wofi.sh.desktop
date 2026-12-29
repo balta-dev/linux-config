@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=/home/balta/linux-config/scripts/wofi.sh
+Name=wofi
+NoDisplay=true
+StartupNotify=false
+Type=Application
+X-KDE-GlobalAccel-CommandShortcut=true

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=bash -c '/home/balta/linux-config/scripts/kitty-close.sh'
+Name=kitty-close
+NoDisplay=true
+StartupNotify=false
+Type=Application
+X-KDE-GlobalAccel-CommandShortcut=true

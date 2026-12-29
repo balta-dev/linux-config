@@ -1,0 +1,9 @@
+com.github.Matoking.protontricks
+net.davidotek.pupgui2
+org.cubocore.CoreKeyboard
+org.gimp.GIMP
+org.gnome.Calculator
+org.gnome.FontManager
+org.gnome.clocks
+org.jflap.JFLAP
+org.nomacs.ImageLounge

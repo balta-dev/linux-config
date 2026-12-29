@@ -9,6 +9,8 @@ export LANGUAGE=es_ES.UTF-8
 
 # GTK/QT
 export GTK_THEME="Adwaita-dark"
-export QT_QPA_PLATFORM=xcb
+export QT_QPA_PLATFORM="wayland;xcb"
 export QT_QPA_PLATFORMTHEME=qt5ct
-export QT_QPA_PLATFORM_PLUGIN_PATH=/usr/lib/qt/plugins/platforms
+
+# Terminal por defecto
+export TERMINAL=kitty

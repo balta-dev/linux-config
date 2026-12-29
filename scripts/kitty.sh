@@ -1,10 +1,10 @@
 #!/bin/bash
 
-SOCKET=$(ls /tmp/kitty* 2>/dev/null | head -n1)
+SOCKET="unix:/tmp/kitty-single"
 
-if [ -z "$SOCKET" ] || ! pgrep -x kitty >/dev/null; then
-    kitty --single-instance
-else
-    kitty @ --to "unix:$SOCKET" launch --type=tab --cwd=current
-    kitty @ --to "unix:$SOCKET" focus-window
+if ! [ -S /tmp/kitty-single ]; then
+    /usr/bin/kitty --listen-on "$SOCKET" &
+    exit
 fi
+
+/usr/bin/kitty @ --to "$SOCKET" launch --type=tab --cwd="$PWD"
